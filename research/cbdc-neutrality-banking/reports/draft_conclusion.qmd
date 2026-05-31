@@ -1,0 +1,24 @@
+---
+title: "Conclusion: Navigating the Trade-offs of CBDC Design"
+author: "Research Team"
+date: "2026-04-09"
+format: pdf
+---
+
+# Conclusion
+
+This paper has empirically investigated the impact of retail Central Bank Digital Currency (CBDC) introduction on the banking sector, with a specific focus on bank heterogeneity. Using the staggered rollout of the e-CNY in China as a natural experiment and employing a Triple-Difference (DDD) identification strategy, we provide evidence that the introduction of a retail CBDC is not neutral across the banking landscape.
+
+Our findings reveal a significant "unleveled disintermediation" effect: while the aggregate banking system remains resilient, smaller regional and rural commercial banks experience a **4.83% relative contraction in deposit growth** compared to large state-owned banks. This effect is driven by a "flight to safety," where depositors perceive the risk-free central bank money as a closer substitute for the deposits of smaller lenders than for the "Too Big to Fail" major banks. Furthermore, we find that this deposit drain translates into a reduction in the credit supply of smaller banks, potentially impacting local economic growth and SME financing.
+
+## Policy Implications
+Our results offer critical insights for central banks currently designing their CBDC frameworks:
+
+1. **Holding Limits and Non-Interest Status:** To protect the stability of smaller lenders, policymakers should implement tight holding limits for individual users and maintain the non-interest-bearing status of CBDC to minimize direct competition with retail deposits.
+2. **Tiered Access and Liquidity Support:** Central banks should ensure that smaller banks have seamless access to central bank liquidity recycling programs to offset deposit flight. A "two-tier" system must not only involve small banks in distribution but also protect their funding base through targeted liquidity facilities.
+3. **Phased Implementation:** The staggered pilot approach, as demonstrated by China, is invaluable for monitoring localized stress and fine-tuning parameters before a full-scale nationwide launch.
+
+## Limitations and Future Research
+While our study provides early empirical evidence, it is subject to certain limitations. Our current sample relies on major listed and regional banks; future research using more comprehensive, non-listed bank data could provide a more detailed map of the regional banking stress. Additionally, as the e-CNY pilot evolves, investigating the long-term impact on bank profitability and risk-taking behavior would be a fruitful area for further study.
+
+In conclusion, the successful introduction of a CBDC requires a careful balancing act between payment innovation and financial stability. By acknowledging and addressing the vulnerabilities of smaller regional lenders, central banks can ensure that the transition to a digital currency era is both inclusive and stable.

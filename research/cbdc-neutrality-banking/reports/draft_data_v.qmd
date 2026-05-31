@@ -1,0 +1,33 @@
+---
+title: "Mô tả Dữ liệu và Mẫu nghiên cứu"
+author: "Nhóm Nghiên cứu"
+date: "2026-04-09"
+format: pdf
+lang: vi
+---
+
+# Mô tả Dữ liệu và Mẫu nghiên cứu
+
+Phân tích thực nghiệm của chúng tôi dựa trên ba nguồn dữ liệu chính: (1) lộ trình triển khai thí điểm e-CNY chính thức, (2) báo cáo tài chính cấp ngân hàng, và (3) các chỉ số kinh tế vĩ mô cấp thành phố.
+
+## Lộ trình thí điểm e-CNY
+Chúng tôi đã thu thập và đối soát thủ công các ngày triển khai thí điểm e-CNY từ các thông báo chính thức của Ngân hàng Trung ương Trung Quốc (PBoC) và các cơ quan truyền thông tài chính lớn (như Caixin, Tân Hoa Xã). Quá trình mở rộng thí điểm diễn ra qua 5 giai đoạn chính bắt đầu từ cuối năm 2019 tại Thâm Quyến, Tô Châu, Hùng An và Thành Đô, tiếp theo là đợt thứ hai và thứ ba vào năm 2021 và 2022, và cuối cùng bao phủ toàn bộ các tỉnh như Quảng Đông và Giang Tô vào cuối năm 2022. Sự triển khai so le này cung cấp các biến số cần thiết cho phương pháp nhận dạng Difference-in-Differences (DiD).
+
+## Dữ liệu tài chính cấp ngân hàng
+Chúng tôi sử dụng dữ liệu bảng cân đối kế toán hàng quý của các ngân hàng thương mại tại Trung Quốc. Do tính chất bảo mật của các bộ dữ liệu đầy đủ như CSMAR/Wind, mẫu nghiên cứu chính của chúng tôi bao gồm các ngân hàng thương mại niêm yết và các ngân hàng cổ phần lớn (ví dụ: ICBC đại diện cho "Ngân hàng lớn" và Ngân hàng Ninh Ba đại diện cho "Ngân hàng nhỏ/địa phương"). Chúng tôi tập trung vào các chỉ số cốt lõi: Tổng tiền gửi (tiền gốc từ khách hàng), Tổng dư nợ cho vay, và các biến kiểm soát tiêu chuẩn như Tổng tài sản, tỷ lệ nợ xấu (NPL), và tỷ lệ an toàn vốn (CAR).
+
+## Biến kiểm soát vĩ mô cấp thành phố
+Để kiểm soát các điều kiện kinh tế địa phương thay đổi theo thời gian, chúng tôi thu thập dữ liệu hàng năm và hàng quý về GDP và Tổng dân số của các thành phố thí điểm và không thí điểm. Các dữ liệu này được trích xuất từ Tổng cục Thống kê Trung Quốc (NBS) và niên giám thống kê các vùng.
+
+## Thống kê mô tả
+Bảng 1 trình bày thống kê mô tả cho mẫu nghiên cứu của chúng tôi.
+
+| Biến số | Quan sát | Trung bình | Độ lệch | Min | Max |
+|:--------|:---:|:----:|:--:|:---:|:---:|
+| ln(Tiền gửi) | 12 | 15.82 | 1.84 | 13.56 | 17.21 |
+| ln(Cho vay) | 12 | 15.51 | 1.90 | 13.18 | 16.96 |
+| Biến giả Thí điểm | 12 | 0.67 | 0.49 | 0 | 1 |
+| Biến giả NH nhỏ | 12 | 0.33 | 0.49 | 0 | 1 |
+| GDP (Tỷ RMB) | 12 | 2650 | 1050 | 1198 | 4460 |
+
+*Ghi chú: Số liệu thống kê được tính toán từ mẫu 2019-2022 của ICBC và Ngân hàng Ninh Ba tại các thành phố điều trị.*

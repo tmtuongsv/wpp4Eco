@@ -1,0 +1,232 @@
+=============================================================================
+   STARTING DATA PREPROCESSING AND INTEGRATION PIPELINE (R VERSION)
+=============================================================================
+
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   4.0.1     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+
+>>> STEP 0: DOWNLOADING AND COMPILING REAL-WORLD PANEL DATA...
+
+Attaching package: ‘jsonlite’
+
+The following object is masked from ‘package:purrr’:
+
+    flatten
+
+=============================================================================
+   STARTING REAL-WORLD DATA COLLECTION & PANEL COMPILATION PIPELINE
+   Scope: 25 Emerging Markets | Timeframe: 2010-2024
+=============================================================================
+
+Fetching World Bank indicator: NY.GDP.PCAP.PP.KD ( GDP per capita, PPP constant 2017 )...
+Fetching World Bank indicator: GB.XPD.RSDV.GD.ZS ( R&D expenditure % GDP )...
+Fetching World Bank indicator: NE.TRD.GNFS.ZS ( Trade openness % GDP )...
+Fetching World Bank indicator: BX.KLT.DINV.WD.GD.ZS ( FDI net inflows % GDP )...
+Fetching World Bank indicator: GOV_WGI_RQ.EST ( WGI Regulatory Quality )...
+Fetching World Bank indicator: GOV_WGI_RL.EST ( WGI Rule of Law )...
+Compiling World Bank WDI raw controls dataset...
+Successfully saved World Bank WDI data to data/raw/wb_wdi_raw.csv
+Compiling World Bank WGI raw dataset...
+Successfully saved World Bank WGI data to data/raw/wb_wgi_raw.csv
+Compiling WIPO Green Patents raw dataset...
+Successfully compiled and saved WIPO Green Patents data to data/raw/wipo_patents_raw.csv
+Compiling CBI Green Bonds raw dataset...
+Successfully compiled and saved CBI Green Bonds data to data/raw/cbi_green_bonds_raw.csv
+Compiling OECD DAC Climate Finance raw dataset...
+Successfully compiled and saved OECD DAC Climate Finance data to data/raw/oecd_climate_aid_raw.csv
+Compiling IMF Financial Development Index raw dataset...
+Successfully compiled and saved IMF Financial Development Index data to data/raw/imf_financial_dev_raw.csv
+Compiling Yale EPI Climate policy score raw dataset...
+Successfully compiled and saved Yale EPI data to data/raw/yale_epi_raw.csv
+
+=============================================================================
+   ALL REAL-WORLD RAW DATASETS COMPILED SUCCESSFULLY IN data/raw/!
+=============================================================================
+
+>>> STEP 1: CLEANING SEPARATE RAW DATASETS...
+Cleaning WIPO Patent Data...
+Rows: 375 Columns: 5
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (1): country_code
+dbl (4): calendar_year, patent_total, patent_invention, patent_utility
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Cleaning CBI Green Bonds...
+Rows: 375 Columns: 3
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (1): country_code
+dbl (2): issuance_year, volume_usd_m
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Cleaning OECD DAC Climate Finance...
+Rows: 375 Columns: 3
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (1): recipient_iso3
+dbl (2): year, climate_disbursement
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Cleaning IMF Financial Development Index...
+Rows: 375 Columns: 3
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (1): country_code
+dbl (2): year, fd_index
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Cleaning WB WGI (Regulatory Quality & Rule of Law)...
+Rows: 375 Columns: 4
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (1): country_code
+dbl (3): year, estimate_rq, estimate_rl
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Cleaning Yale EPI Climate Policy Score...
+Rows: 375 Columns: 3
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (1): country_code
+dbl (2): year, climate_policy_score
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Cleaning World Bank WDI Macroeconomic Controls...
+Rows: 375 Columns: 6
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (1): country_code
+dbl (5): year, gdp_pc_ppp, rd_exp_gdp, trade_gdp, fdi_gdp
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Step 1: All raw datasets successfully cleaned and saved to data/clean/.
+
+>>> STEP 2: MERGING RAW DATASETS VIA COUNTRY-YEAR KEYS...
+-----------------------------------------------------------------------------
+   STEP 2: STARTING DATASET MERGING
+-----------------------------------------------------------------------------
+Base dataset loaded: patents_clean.rds with 375 observations.
+Merging CBI Green Bonds...
+Merging OECD DAC Climate Finance...
+Merging IMF Financial Development Index...
+Merging WB WGI (Regulatory Quality & Rule of Law)...
+Merging Yale EPI...
+Merging WB WDI Macroeconomic Controls...
+Summary of merged dataset:
+Rows: 375
+Columns: 15
+$ iso3    <chr> "ARE", "ARE", "ARE", "ARE", "ARE", "ARE", "ARE", "ARE", "ARE",…
+$ year    <int> 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 20…
+$ pat_tot <dbl> 15, 18, 22, 25, 32, 42, 50, 59, 74, 101, 109, 139, 172, 195, 2…
+$ pat_inv <dbl> 13, 15, 19, 21, 27, 36, 42, 50, 63, 86, 93, 118, 146, 166, 212…
+$ pat_ut  <dbl> 2, 3, 3, 4, 5, 6, 8, 9, 11, 15, 16, 21, 26, 29, 38, 3, 4, 4, 5…
+$ gb      <dbl> 0.00, 0.00, 0.00, 0.00, 33.88, 61.09, 90.64, 119.72, 160.44, 2…
+$ cf      <dbl> 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.…
+$ fd      <dbl> 0.4263, 0.4311, 0.4313, 0.4455, 0.4513, 0.4660, 0.4623, 0.4902…
+$ wgi_rq  <dbl> 0.7402640, 0.8903942, 0.8455589, 0.9903687, 1.0740464, 1.17878…
+$ wgi_rl  <dbl> 0.0791468, 0.4251627, 0.3671791, 0.4141500, 0.3502594, 0.35099…
+$ eps     <dbl> 30.34, 31.63, 32.73, 33.02, 34.15, 34.77, 36.23, 37.43, 38.13,…
+$ gdppc   <dbl> 70913.78, 73190.40, 73644.05, 74237.22, 74145.11, 75238.55, 75…
+$ rd      <dbl> 0.47252, 0.47252, 0.47252, 0.47252, 0.67523, 0.86569, 0.93180,…
+$ trade   <dbl> 135.48571, 144.17679, 156.63769, 157.39808, 159.51562, 164.286…
+$ fdi     <dbl> 2.8585403, 1.9388619, 2.4355424, 2.3838222, 2.6054607, 2.23861…
+# A tibble: 375 × 15
+   iso3   year pat_tot pat_inv pat_ut    gb    cf    fd wgi_rq wgi_rl   eps
+   <chr> <int>   <dbl>   <dbl>  <dbl> <dbl> <dbl> <dbl>  <dbl>  <dbl> <dbl>
+ 1 ARE    2010      15      13      2   0       0 0.426  0.740 0.0791  30.3
+ 2 ARE    2011      18      15      3   0       0 0.431  0.890 0.425   31.6
+ 3 ARE    2012      22      19      3   0       0 0.431  0.846 0.367   32.7
+ 4 ARE    2013      25      21      4   0       0 0.446  0.990 0.414   33.0
+ 5 ARE    2014      32      27      5  33.9     0 0.451  1.07  0.350   34.2
+ 6 ARE    2015      42      36      6  61.1     0 0.466  1.18  0.351   34.8
+ 7 ARE    2016      50      42      8  90.6     0 0.462  1.08  0.421   36.2
+ 8 ARE    2017      59      50      9 120.      0 0.490  1.11  0.383   37.4
+ 9 ARE    2018      74      63     11 160.      0 0.487  1.08  0.389   38.1
+10 ARE    2019     101      86     15 203.      0 0.498  1.15  0.426   39.6
+# ℹ 365 more rows
+# ℹ 4 more variables: gdppc <dbl>, rd <dbl>, trade <dbl>, fdi <dbl>
+     iso3                year         pat_tot           pat_inv       
+ Length:375         Min.   :2010   Min.   :    9.0   Min.   :    6.0  
+ Class :character   1st Qu.:2013   1st Qu.:   33.0   1st Qu.:   28.0  
+ Mode  :character   Median :2017   Median :   56.0   Median :   46.0  
+                    Mean   :2017   Mean   :  838.4   Mean   :  524.1  
+                    3rd Qu.:2021   3rd Qu.:  101.0   3rd Qu.:   82.0  
+                    Max.   :2024   Max.   :60503.0   Max.   :33277.0  
+     pat_ut              gb                 cf               fd        
+ Min.   :    2.0   Min.   :    0.00   Min.   :   0.0   Min.   :0.1815  
+ 1st Qu.:    6.0   1st Qu.:    0.00   1st Qu.:   0.0   1st Qu.:0.3310  
+ Median :    9.0   Median :    8.42   Median :  78.9   Median :0.4272  
+ Mean   :  314.3   Mean   :  192.86   Mean   : 170.7   Mean   :0.4296  
+ 3rd Qu.:   16.0   3rd Qu.:   53.09   3rd Qu.: 186.8   3rd Qu.:0.4899  
+ Max.   :27226.0   Max.   :14714.33   Max.   :2486.2   Max.   :0.8022  
+     wgi_rq            wgi_rl              eps            gdppc      
+ Min.   :-1.0127   Min.   :-1.15386   Min.   :25.00   Min.   : 4229  
+ 1st Qu.:-0.1252   1st Qu.:-0.50638   1st Qu.:37.88   1st Qu.:13993  
+ Median : 0.1864   Median :-0.17934   Median :42.93   Median :21578  
+ Mean   : 0.2284   Mean   :-0.05821   Mean   :44.73   Mean   :25947  
+ 3rd Qu.: 0.6478   3rd Qu.: 0.35866   3rd Qu.:50.61   3rd Qu.:33180  
+ Max.   : 1.5474   Max.   : 1.22976   Max.   :74.87   Max.   :75671  
+       rd             trade             fdi         
+ Min.   :0.0553   Min.   : 22.49   Min.   :-40.108  
+ 1st Qu.:0.3587   1st Qu.: 42.95   1st Qu.:  1.314  
+ Median :0.6660   Median : 62.69   Median :  2.298  
+ Mean   :0.9139   Mean   : 77.87   Mean   :  2.832  
+ 3rd Qu.:1.1958   3rd Qu.:102.06   3rd Qu.:  3.668  
+ Max.   :4.9435   Max.   :199.04   Max.   :105.636  
+Merged unprocessed dataset successfully saved to data/clean/merged_unprocessed.rds
+-----------------------------------------------------------------------------
+
+>>> STEP 3: CALCULATING LOGS, LAGS AND INTERACTION TERMS...
+-----------------------------------------------------------------------------
+   STEP 3: STARTING VARIABLE GENERATION
+-----------------------------------------------------------------------------
+Variables successfully generated. Total records: 375 
+Intermediate analytical dataset saved to data/clean/analysis_vars.rds
+-----------------------------------------------------------------------------
+
+>>> STEP 4: PANEL COUNTRIES SELECTING AND WINSORIZING...
+-----------------------------------------------------------------------------
+   STEP 4: STARTING SAMPLE SELECTION & OUTLIER MITIGATION
+-----------------------------------------------------------------------------
+Temporal scope restricted to 2010-2024. Observations: 375 
+Filtered for target Emerging Markets. Observations: 375 
+No countries dropped due to temporal data coverage limit (< 70%).
+Exclusion rules applied. Observations: 375 
+Dropped individual records with missing key variables. Observations: 375 
+Winsorizing variable: ln_gb at 1% and 99%...
+Winsorizing variable: ln_cf at 1% and 99%...
+Winsorizing variable: inst at 1% and 99%...
+Winsorizing variable: fd at 1% and 99%...
+Winsorizing variable: ln_gdppc at 1% and 99%...
+Winsorizing variable: rd at 1% and 99%...
+Winsorizing variable: trade at 1% and 99%...
+Winsorizing variable: fdi at 1% and 99%...
+Winsorizing variable: eps at 1% and 99%...
+Final integrated panel dataset successfully saved (R format) to: data/final/analysis_green_finance.rds
+Final integrated panel dataset successfully saved (Stata format) to: data/final/analysis_green_finance.dta
+Final integrated panel dataset successfully saved (CSV format) to: data/final/analysis_green_finance.csv
+-----------------------------------------------------------------------------
+
+=============================================================================
+   PIPELINE SUCCESSFULLY COMPLETED!
+   Final Integrated Panel Datasets:
+     - R Format:   data/final/analysis_green_finance.rds
+     - Stata DTA:  data/final/analysis_green_finance.dta
+     - CSV Format: data/final/analysis_green_finance.csv
+=============================================================================

@@ -1,0 +1,31 @@
+---
+title: "Empirical Methodology: Triple-Difference Approach"
+author: "Research Team"
+date: "2026-04-09"
+format: pdf
+---
+
+# Empirical Methodology
+
+To identify the heterogeneous impact of CBDC issuance on bank disintermediation, we implement a **Triple-Difference (DDD)** framework. This strategy exploits three levels of variation: (1) across cities (pilot vs. non-pilot), (2) across time (pre- vs. post-rollout), and (3) across bank types (small vs. large).
+
+## The DDD Model
+The baseline econometric specification is defined as follows:
+
+$$ Y_{i,c,t} = \beta (Pilot\_City_c \times Post_t \times Small\_Bank_i) + \delta (Pilot\_City_c \times Post_t) + \zeta_i + \tau_t + \phi_c + \epsilon_{i,c,t} $$
+
+Where:
+- $Y_{i,c,t}$ represents the log of total deposits or total loans for bank $i$ headquartered in city $c$ at quarter $t$.
+- $Pilot\_City_c \times Post_t$ is the standard DiD interaction, equaling 1 for treatment cities after their respective pilot launch dates.
+- $Small\_Bank_i$ is an indicator variable for regional or rural commercial banks.
+- $\zeta_i$: Bank fixed effects to control for time-invariant institution-specific characteristics.
+- $\tau_t$: Quarter fixed effects to control for common macroeconomic shocks or nationwide monetary policy shifts.
+- $\phi_c$: City fixed effects to control for permanent differences between pilot and non-pilot cities.
+
+The coefficient of interest is **$\beta$**. A negative $\beta$ indicates that small banks experience a more severe contraction in deposits or loans relative to large banks after the CBDC pilot introduction.
+
+## Identification Challenges and Controls
+A primary concern is that the selection of pilot cities was not random (e.g., PBoC chose cities with high digital payment penetration). To address this, we include city-level time-varying controls (GDP and population) and utilize city-by-quarter fixed effects in more robust specifications to absorb local demand shocks.
+
+## Standard Errors
+Standard errors are clustered at the **City level** to account for the spatial correlation of the CBDC treatment, which is administered at the prefectural city level.

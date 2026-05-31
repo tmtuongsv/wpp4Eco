@@ -1,0 +1,43 @@
+---
+title: "Econometric Strategy: CBDC and Bank Heterogeneity"
+author: "Research Team"
+date: "2026-04-09"
+format: pdf
+---
+
+# 1. Baseline Specification
+
+We utilize a **Triple-Difference (DDD)** approach to identify the heterogeneous impact of CBDC introduction across bank types. The baseline equation is:
+
+$$ Y_{i,c,t} = \beta (Pilot\_City_c \times Post_t \times Small\_Bank_i) + \delta (Pilot\_City_c \times Post_t) + \lambda X_{i,t} + \alpha_i + \gamma_{c,t} + \epsilon_{i,c,t} $$
+
+Where:
+- $Y_{i,c,t}$: Deposit growth or Credit supply for bank $i$ in city $c$ at quarter $t$.
+- $Pilot\_City_c \times Post_t$: The standard DiD term (equals 1 for treatment cities after rollout).
+- $Small\_Bank_i$: Dummy variable for regional/small banks.
+- $X_{i,t}$: Bank-level controls (Size, ROA, CAR).
+- $\alpha_i$: Bank Fixed Effects (controlling for time-invariant bank characteristics).
+- $\gamma_{c,t}$: City-by-Quarter Fixed Effects (controlling for local economic shocks).
+- **Coefficient of interest:** $\beta$, which captures the *additional* impact of CBDC on small banks compared to large banks.
+
+# 2. Identification Assumptions
+
+## 2.1. Parallel Trends
+The key assumption is that in the absence of the CBDC pilot, the deposit growth of small banks in pilot cities would have followed the same trend as small banks in non-pilot cities. We will test this using an **Event Study** specification:
+
+$$ Y_{i,c,t} = \sum_{\tau = -k}^m \beta_\tau (Pilot\_City_c \times D_{c, t+\tau} \times Small\_Bank_i) + \dots + \epsilon_{i,c,t} $$
+
+## 2.2. Standard Errors
+Standard errors will be **clustered at the City level** to account for spatial correlation in the treatment (CBDC rollout is city-based).
+
+# 3. Robustness Checks
+
+1. **Alternative Small Bank Definition:** Re-run analysis using a continuous measure of asset size or a different threshold for "small".
+2. **Placebo Test:** Randomly reassign the pilot adoption dates to different quarters and check if the result vanishes.
+3. **Excluding Tier-1 Cities:** Remove major cities like Shenzhen or Beijing to ensure the result isn't driven by unique metropolitan dynamics.
+4. **PSM-DiD:** Use Propensity Score Matching to create a more balanced control group of cities before running the DiD.
+
+# 4. Mechanism Tests
+We will examine if the effect is stronger for:
+- Banks with lower digital adoption (PKU index interaction).
+- Banks with a higher share of retail deposits vs. corporate deposits.

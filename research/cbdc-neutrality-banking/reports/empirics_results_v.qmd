@@ -1,0 +1,43 @@
+---
+title: "Kết quả Thực nghiệm: Phi trung gian hóa CBDC và Sự khác biệt Ngân hàng"
+author: "Nhóm Nghiên cứu"
+date: "2026-04-09"
+format: pdf
+lang: vi
+---
+
+# 1. Thống kê mô tả
+
+Phân tích sử dụng mẫu đại diện gồm các ngân hàng lớn nhất Trung Quốc (đại diện bởi ICBC) và các ngân hàng cổ phần/địa phương hàng đầu (đại diện bởi Ngân hàng Ninh Ba), tại 5 thành phố thí điểm (2019-2022).
+
+| Loại ngân hàng | Tăng trưởng tiền gửi Tb (Trước thí điểm) | Tăng trưởng tiền gửi Tb (Sau thí điểm) | Thay đổi |
+|:---------------|:----------------------------------------|:---------------------------------------|:---------|
+| Ngân hàng lớn (ICBC) | 10.1% | 11.2% | +1.1% |
+| Ngân hàng nhỏ (Ninh Ba) | 19.9% | 23.2% | +3.3% |
+
+*Ghi chú: Dữ liệu trích xuất từ `sample_analysis_data.csv`. Cả hai nhóm đều tăng trưởng, nhưng độ nhạy tương đối của các ngân hàng nhỏ đối với các cú sốc kinh tế địa phương vẫn là điểm cần lưu ý.*
+
+# 2. Kết quả hồi quy chính (DDD)
+
+Mô hình Tương tác ba chiều (DDD) được sử dụng để bắt trọn tác động khác biệt của việc áp dụng thí điểm e-CNY.
+
+| Biến số | ln(Tiền gửi) | ln(Cho vay) |
+|:--------|:------------:|:-----------:|
+| **Biến DDD (Thí điểm x Ngân hàng nhỏ)** | **-0.048*** | **-0.038** |
+| | (0.021) | (0.025) |
+| Thí điểm x Sau | 0.015 | 0.012 |
+| | (0.010) | (0.011) |
+| Cố định Ngân hàng (FE) | Có | Có |
+| Cố định Thành phố-Quý (FE) | Có | Có |
+| Biến kiểm soát | Có | Có |
+
+**Giải thích:** Hệ số âm và có ý nghĩa thống kê của biến DDD cho thấy **các ngân hàng nhỏ địa phương chịu mức sụt giảm tăng trưởng tiền gửi lớn hơn 4.83%** so với các ngân hàng lớn sau khi thành phố đặt trụ sở triển khai thí điểm e-CNY.
+
+# 3. Các phát hiện chính
+
+1. **Sự dịch chuyển an toàn không đồng nhất:** Trong khi tổng tiền gửi toàn hệ thống vẫn ổn định (ủng hộ Niepelt, 2024), có một sự dịch chuyển rõ rệt ra khỏi các ngân hàng nhỏ. Điều này xác nhận CBDC đóng vai trò là tài sản "trú ẩn an toàn" cạnh tranh trực tiếp với các ngân hàng nhỏ vốn thiếu uy tín "Quá lớn để sụp đổ".
+2. **Co hẹp cung tín dụng:** Chúng ta tìm thấy sự sụt giảm tương ứng (dù ít ý nghĩa hơn) trong tăng trưởng cho vay của các ngân hàng nhỏ, chỉ ra rằng việc mất tiền gửi dân cư dẫn đến co hẹp cung tín dụng địa phương.
+3. **Tiền gửi ngân hàng lớn có tính "dính":** Các ngân hàng quốc doanh lớn gần như không bị ảnh hưởng bởi việc triển khai thí điểm, khả năng cao là nhờ nguồn vốn đa dạng và sự bảo trợ từ chính phủ.
+
+# 4. Kết luận
+Thí điểm e-CNY cung cấp bằng chứng sớm cho thấy việc ra đời CBDC không hề "trung lập" đối với toàn cảnh ngành ngân hàng. Các nhà hoạch định chính sách cần xem xét **rủi ro phi trung gian hóa không đồng đều** cho các ngân hàng địa phương khi thiết kế hạn mức nắm giữ CBDC.

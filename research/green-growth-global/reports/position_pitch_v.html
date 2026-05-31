@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>position_pitch_v</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="position_pitch_v_files/libs/clipboard/clipboard.min.js"></script>
+<script src="position_pitch_v_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="position_pitch_v_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="position_pitch_v_files/libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="position_pitch_v_files/libs/quarto-html/popper.min.js"></script>
+<script src="position_pitch_v_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="position_pitch_v_files/libs/quarto-html/anchor.min.js"></script>
+<link href="position_pitch_v_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="position_pitch_v_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="position_pitch_v_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="position_pitch_v_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="position_pitch_v_files/libs/bootstrap/bootstrap-d6a003b94517c951b2d65075d42fb01b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="tài-liệu-pitch-tài-chính-xanh-và-hướng-dịch-chuyển-của-tiến-bộ-công-nghệ-bằng-chứng-xuyên-quốc-gia-về-đổi-mới-sáng-tạo-carbon-thấp-ở-các-thị-trường-mới-nổi" class="level1">
+<h1>Tài liệu Pitch: Tài chính Xanh và Hướng dịch chuyển của Tiến bộ Công nghệ: Bằng chứng Xuyên quốc gia về Đổi mới Sáng tạo Carbon thấp ở các Thị trường Mới nổi</h1>
+<section id="tiêu-đề-làm-việc" class="level2">
+<h2 class="anchored" data-anchor-id="tiêu-đề-làm-việc">1. Tiêu đề làm việc</h2>
+<p><strong>Tài chính Xanh và Hướng dịch chuyển của Tiến bộ Công nghệ: Bằng chứng Xuyên quốc gia về Đổi mới Sáng tạo Carbon thấp ở các Thị trường Mới nổi</strong> <em>(Green Finance and the Direction of Technological Progress: Cross-Country Evidence on Low-Carbon Patenting in Emerging Markets)</em></p>
+</section>
+<section id="câu-hỏi-nghiên-cứu" class="level2">
+<h2 class="anchored" data-anchor-id="câu-hỏi-nghiên-cứu">2. Câu hỏi nghiên cứu</h2>
+<p><em>Làm thế nào và dưới những điều kiện nào tài chính xanh (green finance) định hướng lại tiến bộ công nghệ hướng tới đổi mới sáng tạo carbon thấp ở các thị trường mới nổi (EMs)?</em></p>
+<p>Để giải quyết câu hỏi lớn này, nghiên cứu tập trung vào 3 câu hỏi phụ chuyên sâu: 1. <strong>Hiệu ứng ngưỡng (Threshold effects):</strong> Liệu có tồn tại một quy mô ngưỡng tối thiểu của tài chính xanh để phá vỡ quán tính công nghệ hóa thạch (“path dependency”) và kích hoạt làn sóng đổi mới sáng tạo sạch? (Kiểm định Thuyết Cú hích lớn - Big Push Theory). 2. <strong>Sáng chế tự thân vs.&nbsp;Thích ứng công nghệ (Invention vs.&nbsp;Utility patents):</strong> Tài chính xanh thúc đẩy hoạt động đổi mới sáng tạo xanh tự thân tại biên giới tri thức (invention patents) hay chủ yếu thúc đẩy sự thích ứng, nội địa hóa công nghệ nhập khẩu từ nước ngoài (utility patents)? (Kiểm định mô hình Khoảng cách tới Biên giới Công nghệ - Distance-to-Frontier). 3. <strong>Vai trò điều tiết (Institutional/Financial moderation):</strong> Chất lượng thể chế quốc gia (Regulatory Quality, Rule of Law) và mức độ phát triển của hệ thống tài chính nội địa đóng vai trò điều tiết thế nào đối với hiệu năng hấp thụ công nghệ xanh từ các dòng tài chính xanh toàn cầu? (Kiểm định Thuyết Năng lực hấp thụ - Absorptive Capacity).</p>
+</section>
+<section id="key-papers" class="level2">
+<h2 class="anchored" data-anchor-id="key-papers">3. Key Papers</h2>
+<ol type="1">
+<li><strong>Aghion, P., Dechezleprêtre, A., Hémous, D., Martin, R., &amp; Van Reenen, J. (2016), Journal of Political Economy.</strong> <em>Carbon taxes, path dependency, and directed technical change: Evidence from the auto industry.</em>
+<ul>
+<li><em>Vai trò:</em> Cung cấp nền tảng lý thuyết và thực nghiệm kinh điển về tính phụ thuộc vào lộ trình (path dependency) và cách chính sách định hướng tiến bộ công nghệ từ “bẩn” sang “sạch”.</li>
+</ul></li>
+<li><strong>Acemoglu, D., Aghion, P., Bursztyn, L., &amp; Hemous, D. (2012), American Economic Review.</strong> <em>The environment and directed technical change.</em>
+<ul>
+<li><em>Vai trò:</em> Khung lý thuyết cốt lõi chứng minh rằng nếu không có sự can thiệp của chính sách (thuế carbon kết hợp trợ cấp công nghệ sạch), tiến bộ công nghệ sẽ tiếp tục tự động dịch chuyển về phía công nghệ bẩn do lợi thế quy mô lịch sử.</li>
+</ul></li>
+<li><strong>Hansen, B. E. (1999), Journal of Econometrics.</strong> <em>Threshold effects in non-dynamic panels: Estimation, testing, and inference.</em>
+<ul>
+<li><em>Vai trò:</em> Phương pháp luận nền tảng cho mô hình ngưỡng dữ liệu bảng (Panel Threshold Regression) để kiểm định phi tuyến tính và xác định điểm bùng phát (tiêu điểm cho Câu hỏi phụ 1).</li>
+</ul></li>
+</ol>
+</section>
+<section id="động-lực-câu-đố" class="level2">
+<h2 class="anchored" data-anchor-id="động-lực-câu-đố">4. Động lực / Câu đố</h2>
+<p>Các lý thuyết về tăng trưởng xanh nhấn mạnh rằng để đạt được sự tách rời (decoupling) giữa tăng trưởng kinh tế và phát thải khí nhà kính, các quốc gia phải chuyển dịch căn bản hướng đi của tiến bộ công nghệ. Tuy nhiên, các thị trường mới nổi (EMs) đang đối mặt với một câu đố hóc búa xuất phát từ hai khuyết tật thị trường lớn: 1. <strong>Sự phụ thuộc lộ trình công nghệ (Technological Path Dependency) &amp; Khóa carbon (Carbon Lock-in):</strong> Theo lý thuyết Tiến bộ Công nghệ Định hướng (DTC) của <strong>Acemoglu et al.&nbsp;(2012)</strong>, do khu vực năng lượng hóa thạch có lịch sử phát triển lâu đời, nó có ưu thế tuyệt đối về cả quy mô thị trường và năng suất tích lũy. Lực lượng thị trường tự do sẽ tiếp tục tự động dịch chuyển đổi mới sáng tạo về phía bẩn. 2. <strong>Khuyết tật Ngoại tác kép (Double Externality Problem):</strong> Theo <strong>Rennings (2000)</strong>, đổi mới sáng tạo xanh vừa bị giảm động lực do tính chất lan tỏa tri thức vĩ mô (<em>knowledge spillovers</em>), vừa bị ảnh hưởng bởi ngoại tác môi trường chưa được nội hóa hóa (uninternalized environmental externality) vào giá thị trường.</p>
+<p>Tài chính xanh (green bonds, dòng vốn khí hậu toàn cầu) được kỳ vọng là đòn bẩy tài chính để nội hóa các ngoại tác này. Tuy nhiên, tại các thị trường mới nổi, nơi năng lực R&amp;D nội địa còn yếu và đối mặt với các ràng buộc thanh khoản nghiêm trọng (<em>liquidity constraints</em>), liệu chỉ cần “bơm” vốn xanh là đủ? Liệu hiệu quả của nó có phụ thuộc vào một quy mô ngưỡng tối thiểu để tạo ra tác động lan tỏa phi tuyến tính? Hơn nữa, theo lý thuyết khoảng cách công nghệ, liệu tài chính xanh có thực sự tạo ra công nghệ đột phá mới tại biên giới tri thức (invention patents) hay chỉ đơn thuần là hỗ trợ tài chính cho việc nhập khẩu và thích ứng công nghệ cũ của phương Tây thông qua các cải tiến nhỏ (utility patents)? Hiểu rõ cơ chế này là cực kỳ quan trọng để tối ưu hóa nguồn lực tài chính xanh toàn cầu.</p>
+</section>
+<section id="chiến-lược-nhận-dạng-mô-hình-kinh-tế-lượng" class="level2">
+<h2 class="anchored" data-anchor-id="chiến-lược-nhận-dạng-mô-hình-kinh-tế-lượng">5. Chiến lược Nhận dạng &amp; Mô hình Kinh tế lượng</h2>
+<p>Chúng tôi áp dụng hai phương pháp bổ trợ mạnh mẽ trên dữ liệu bảng xuyên quốc gia:</p>
+<section id="mô-hình-1-dynamic-panel-system-gmm-blundell-bond-1998" class="level3">
+<h3 class="anchored" data-anchor-id="mô-hình-1-dynamic-panel-system-gmm-blundell-bond-1998">Mô hình 1: Dynamic Panel System GMM (Blundell &amp; Bond, 1998)</h3>
+<p>Để xử lý hiện tượng tự tương quan của biến phụ thuộc (<span class="math inline">\(Y_{it}\)</span> có tính quán tính cao do hoạt động R&amp;D năm nay phụ thuộc vào tích lũy tri thức quá khứ), và giải quyết triệt để vấn đề nội sinh (nội sinh hai chiều, tương quan ngược giữa dòng vốn tài chính và hoạt động sáng chế), chúng tôi thiết lập phương trình động:</p>
+<p><span class="math display">\[Y_{it} = \beta_0 + \beta_1 Y_{i,t-1} + \beta_2 GF_{it} + \beta_3 Mod_{it} + \beta_4 (GF_{it} \times Mod_{it}) + \mathbf{X}'_{it}\gamma + \alpha_i + \eta_t + \epsilon_{it}\]</span></p>
+<p>Trong đó: - <span class="math inline">\(Y_{it}\)</span> là số lượng đơn đăng ký bằng sáng chế xanh (Tổng số, Sáng chế đột phá - Invention, hoặc Giải pháp hữu ích - Utility) của quốc gia <span class="math inline">\(i\)</span> trong năm <span class="math inline">\(t\)</span>. - <span class="math inline">\(GF_{it}\)</span> là dòng vốn tài chính xanh (phát hành trái phiếu xanh hoặc viện trợ khí hậu). - <span class="math inline">\(Mod_{it}\)</span> là biến điều tiết đại diện cho <strong>Năng lực hấp thụ vĩ mô (Absorptive Capacity)</strong>: Chỉ số Chất lượng thể chế WGI hoặc Chỉ số phát triển tài chính IMF. - <span class="math inline">\(GF_{it} \times Mod_{it}\)</span> là số hạng tương tác để kiểm định vai trò điều tiết. - <span class="math inline">\(\mathbf{X}_{it}\)</span> là véc-tơ các biến kiểm soát vĩ mô (GDP/capita, R&amp;D % GDP, Độ mở thương mại, FDI). - <span class="math inline">\(\alpha_i\)</span> là hiệu ứng cố định quốc gia, <span class="math inline">\(\eta_t\)</span> là hiệu ứng cố định năm, và <span class="math inline">\(\epsilon_{it}\)</span> là sai số ngẫu nhiên.</p>
+<p>Ước lượng System GMM sử dụng các biến trễ của biến phụ thuộc và biến độc lập trong sai phân và cấp độ làm công cụ nội sinh (instruments), kết hợp kiểm định Arellano-Bond (AR(1), AR(2)) và kiểm định Hansen/Sargan về tính hợp lệ của công cụ.</p>
+</section>
+<section id="mô-hình-2-panel-threshold-regression-hansen-1999" class="level3">
+<h3 class="anchored" data-anchor-id="mô-hình-2-panel-threshold-regression-hansen-1999">Mô hình 2: Panel Threshold Regression (Hansen, 1999)</h3>
+<p>Để xác định xem có tồn tại hiệu ứng ngưỡng phi tuyến đối với tài chính xanh theo <strong>Thuyết Cú hích lớn (Big Push Theory)</strong> hay không, chúng tôi ước lượng mô hình:</p>
+<p><span class="math display">\[Y_{it} = \mu_i + \mathbf{X}'_{it}\theta + \beta_1 GF_{it} \cdot I(q_{it} \le \gamma) + \beta_2 GF_{it} \cdot I(q_{it} &gt; \gamma) + \epsilon_{it}\]</span></p>
+<p>Trong đó <span class="math inline">\(q_{it}\)</span> là biến ngưỡng (có thể chính là quy mô tài chính xanh <span class="math inline">\(GF_{it}\)</span> để tìm điểm bùng phát về quy mô vốn mồi, hoặc chỉ số phát triển tài chính/thể chế <span class="math inline">\(Mod_{it}\)</span> để tìm ngưỡng năng lực hấp thụ nội địa). <span class="math inline">\(I(\cdot)\)</span> là hàm chỉ thị nhận giá trị 1 nếu điều kiện thỏa mãn và 0 nếu ngược lại. <span class="math inline">\(\gamma\)</span> là giá trị ngưỡng tối ưu được xác định bằng phương pháp tìm kiếm lưới (grid search) tối thiểu hóa tổng bình phương sai số (SSR) và kiểm định bằng kỹ thuật Bootstrap.</p>
+</section>
+</section>
+<section id="giả-thuyết-then-chốt-hypotheses" class="level2">
+<h2 class="anchored" data-anchor-id="giả-thuyết-then-chốt-hypotheses">6. Giả thuyết Then chốt (Hypotheses)</h2>
+<ol type="1">
+<li><strong>Giả thuyết 1 (Quán tính công nghệ - Path Dependency):</strong> Hoạt động đổi mới sáng tạo xanh hiện tại có sự liên hệ chặt chẽ với năng lực công nghệ tích lũy trong quá khứ do tính chất tích lũy tri thức (<span class="math inline">\(\beta_1 &gt; 0\)</span> và có ý nghĩa thống kê).</li>
+<li><strong>Giả thuyết 2a (Bẫy quán tính carbon dưới ngưỡng):</strong> Khi quy mô tài chính xanh tiếp nhận nằm dưới ngưỡng tối thiểu (<span class="math inline">\(\le \gamma\)</span>), tác động của nó lên đổi mới sáng tạo xanh là không đáng kể hoặc rất yếu (<span class="math inline">\(\beta_1 \approx 0\)</span>) do chưa vượt qua được rào cản <strong>chi phí chìm cố định khổng lồ (sunk costs)</strong> của việc chuyển dịch quỹ đạo công nghệ.</li>
+<li><strong>Giả thuyết 2b (Thuyết Cú hích lớn trên ngưỡng):</strong> Khi tài chính xanh vượt ngưỡng tới hạn (<span class="math inline">\(&gt; \gamma\)</span>), nó cung cấp đủ “khối lượng tới hạn” (critical mass) để kích hoạt chuyển dịch công nghệ sạch toàn diện, mang lại hệ số tác động dương và mạnh mẽ (<span class="math inline">\(\beta_2 &gt; \beta_1 &gt; 0\)</span>).</li>
+<li><strong>Giả thuyết 3 (Hiệu ứng bổ trợ tương tác - Absorptive Capacity):</strong> Tài chính xanh phát huy tác dụng mạnh mẽ hơn ở các quốc gia có chất lượng quy định tốt (WGI) và thị trường tài chính phát triển sâu rộng (IMF) nhờ cơ chế kiểm soát tẩy xanh và bảo hộ IPR chặt chẽ (<span class="math inline">\(\beta_4 &gt; 0\)</span>).</li>
+</ol>
+</section>
+<section id="dữ-liệu-nguồn" class="level2">
+<h2 class="anchored" data-anchor-id="dữ-liệu-nguồn">7. Dữ liệu &amp; Nguồn</h2>
+<ul>
+<li><strong>Biến phụ thuộc (<span class="math inline">\(Y_{it}\)</span>):</strong> Số lượng bằng sáng chế xanh (được phân loại theo mã IPC Green Inventory của WIPO), bóc tách thành:
+<ul>
+<li><em>Invention Patents:</em> Đăng ký sáng chế đột phá tại biên giới tri thức (WIPO/PATSTAT).</li>
+<li><em>Utility Models / Patents:</em> Giải pháp hữu ích thích ứng và bắt chước công nghệ (WIPO/PATSTAT).</li>
+</ul></li>
+<li><strong>Tài chính Xanh (<span class="math inline">\(GF_{it}\)</span>):</strong>
+<ul>
+<li>Trái phiếu xanh: Dữ liệu phát hành hàng năm cấp quốc gia từ <strong>Climate Bonds Initiative (CBI)</strong>.</li>
+<li>Viện trợ khí hậu: Dòng tài chính phát triển liên quan đến khí hậu (Climate-related development finance) từ <strong>OECD DAC database</strong>.</li>
+</ul></li>
+<li><strong>Biến điều tiết (<span class="math inline">\(Mod_{it}\)</span>):</strong>
+<ul>
+<li>Chất lượng thể chế: Chỉ số quản trị toàn cầu (WGI) của World Bank, tập trung vào <em>Regulatory Quality</em> và <em>Rule of Law</em>.</li>
+<li>Phát triển tài chính: Chỉ số <em>Financial Development Index</em> của IMF.</li>
+</ul></li>
+<li><strong>Biến kiểm soát (<span class="math inline">\(\mathbf{X}_{it}\)</span>):</strong> GDP per capita, tổng chi tiêu R&amp;D (% GDP), Trade Openness, FDI inflow (% GDP) trích xuất từ <strong>World Bank WDI</strong> và <strong>Penn World Table</strong>. Mức độ nghiêm ngặt của chính sách môi trường đo bằng chỉ số hiệu quả môi trường <strong>Yale EPI</strong>.</li>
+<li><strong>Phạm vi nghiên cứu:</strong> Bảng dữ liệu của 30-40 thị trường mới nổi lớn (như Việt Nam, Indonesia, Thái Lan, Ấn Độ, Brazil, Mexico, Nam Phi, Ba Lan…) trong giai đoạn 2010–2024.</li>
+</ul>
+</section>
+<section id="điểm-mới" class="level2">
+<h2 class="anchored" data-anchor-id="điểm-mới">8. Điểm mới?</h2>
+<ol type="1">
+<li><strong>Kiểm định phi tuyến tính và hiệu ứng ngưỡng đầu tiên:</strong> Khác với các nghiên cứu trước đây giả định mối quan hệ tuyến tính đơn giản, nghiên cứu này là công trình tiên phong áp dụng mô hình ngưỡng Hansen để xác định “điểm bùng phát” về mặt tài chính cần thiết theo Thuyết Cú hích lớn (Big Push) để bẻ gãy quán tính carbon.</li>
+<li><strong>Bóc tách cấu trúc công nghệ phi đối xứng (Invention vs.&nbsp;Utility):</strong> Đi sâu vào bản chất của tiến bộ công nghệ ở các thị trường mới nổi thông qua khung lý thuyết <strong>Khoảng cách tới Biên giới Công nghệ (Distance-to-Frontier)</strong> của <strong>Acemoglu, Aghion &amp; Zilibotti (2006)</strong>. Chúng tôi phân hóa rõ đổi mới sáng tạo đột phá (invention) với sự thích ứng bắt chước công nghệ (utility patents) — một đặc thù cực kỳ quan trọng của các nước đang phát triển chưa từng được nghiên cứu sâu trong văn liệu tài chính xanh.</li>
+<li><strong>Xử lý nội sinh chặt chẽ:</strong> Sử dụng System GMM để giải quyết triệt để mối quan hệ hai chiều giữa dòng vốn tài chính và đổi mới công nghệ, mang lại độ tin cậy nhân quả vượt trội so với các nghiên cứu hồi quy OLS/FE tĩnh thông thường.</li>
+</ol>
+</section>
+<section id="tại-sao-quan-trọng" class="level2">
+<h2 class="anchored" data-anchor-id="tại-sao-quan-trọng">9. Tại sao quan trọng?</h2>
+<p>Nghiên cứu này giải quyết một vấn đề thực tiễn có tính sống còn đối với các EMs đang trong quá trình chuyển đổi năng lượng: - Nếu hiệu ứng ngưỡng tồn tại, điều đó có nghĩa là việc phân bổ vốn manh mún, nhỏ giọt sẽ không mang lại hiệu quả dịch chuyển công nghệ. Các quốc gia cần tập trung nguồn lực để đạt “quy mô lớn tối thiểu” nhằm kích hoạt chuyển dịch. - Nếu tài chính xanh chủ yếu thúc đẩy <em>utility patents</em> chứ không phải <em>invention patents</em>, các chính sách cần được điều chỉnh: EMs nên tập trung vào việc tạo điều kiện cho chuyển giao và hấp thụ công nghệ nước ngoài hơn là cố gắng tài trợ cho các R&amp;D đột phá tự thân trong ngắn hạn. - Xác định rõ vai trò thể chế và thị trường tài chính nội địa giúp các định chế tài chính quốc tế (như WB, IMF, ADB) thiết kế các điều kiện đi kèm hiệu quả khi giải ngân vốn khí hậu.</p>
+</section>
+<section id="mối-lo-ngại-tiềm-ẩn-cách-xử-lý" class="level2">
+<h2 class="anchored" data-anchor-id="mối-lo-ngại-tiềm-ẩn-cách-xử-lý">10. Mối lo ngại tiềm ẩn &amp; Cách xử lý</h2>
+<ul>
+<li><strong>Hiện tượng “Đánh bóng thương hiệu xanh” (Greenwashing) như một Rủi ro đạo đức (Moral Hazard):</strong> Do bất đối xứng thông tin, trái phiếu xanh phát hành nhưng thực tế không chảy vào các dự án xanh thực chất.
+<ul>
+<li><em>Xử lý:</em> Chạy kiểm định độ vững sử dụng riêng dòng vốn viện trợ khí hậu có kiểm toán chặt chẽ của OECD DAC để đối chiếu kết quả với trái phiếu xanh từ CBI.</li>
+</ul></li>
+<li><strong>Giá trị bằng sáng chế không đồng đều:</strong> Số lượng bằng sáng chế tăng không đồng nghĩa với năng suất xanh tăng thực tế.
+<ul>
+<li><em>Xử lý:</em> Trọng số hóa số lượng bằng sáng chế bằng số lần trích dẫn (patent citations - nếu dữ liệu PATSTAT cho phép) hoặc bổ sung kiểm định độ vững với biến phụ thuộc thay thế là năng suất các nhân tố tổng hợp xanh (Green TFP) từ dữ liệu OECD.</li>
+</ul></li>
+</ul>
+</section>
+<section id="tạp-chí-mục-tiêu" class="level2">
+<h2 class="anchored" data-anchor-id="tạp-chí-mục-tiêu">11. Tạp chí Mục tiêu</h2>
+<ul>
+<li><strong>Journal of Environmental Economics and Management (JEEM)</strong> (Tạp chí hàng đầu về kinh tế môi trường, rất ưa chuộng các đóng góp phương pháp luận và lý thuyết chặt chẽ).</li>
+<li><strong>Energy Economics</strong> (Q1, CiteScore lớn, cực kỳ phù hợp cho thực nghiệm tài chính xanh và chuyển dịch năng lượng).</li>
+<li><strong>World Development</strong> (Q1, phù hợp cho các nghiên cứu phát triển xuyên quốc gia có hàm ý chính sách vĩ mô mạnh mẽ).</li>
+</ul>
+</section>
+<section id="đóng-góp-3-dòng" class="level2">
+<h2 class="anchored" data-anchor-id="đóng-góp-3-dòng">12. Đóng góp (3 dòng)</h2>
+<ul>
+<li>Nghiên cứu này tiên phong xác định hiệu ứng ngưỡng phi tuyến của tài chính xanh đối với việc phá vỡ quán tính công nghệ carbon cao tại các thị trường mới nổi.</li>
+<li>Làm sáng tỏ bản chất của tiến bộ công nghệ được tài trợ bởi tài chính xanh thông qua việc bóc tách cấu trúc bằng sáng chế (sáng chế đột phá tại biên giới công nghệ vs.&nbsp;thích ứng giải pháp hữu ích).</li>
+<li>Cung cấp bằng chứng thực nghiệm nhân quả vững chắc về vai trò điều tiết của thể chế và chiều sâu tài chính nội địa đối với hiệu suất hấp thụ công nghệ xanh của dòng vốn toàn cầu.</li>
+</ul>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

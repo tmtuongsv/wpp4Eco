@@ -1,0 +1,6 @@
+# Abstract: CBDC, Bank Heterogeneity, and the Disintermediation Channel
+
+Does the introduction of a retail Central Bank Digital Currency (CBDC) trigger bank disintermediation, and are all banks equally affected? This paper investigates the heterogeneous impact of CBDC on commercial banks by exploiting the staggered rollout of the e-CNY (Digital Yuan) pilot in China from 2019 to 2024. Using a Triple-Difference (DDD) econometric framework, we compare deposit and loan growth across banks headquartered in pilot versus non-pilot cities, differentiated by bank size and status. Our findings reveal a significant "flight to safety": while aggregate banking deposits remain resilient, small regional and rural commercial banks in pilot cities experience a 4.83% relative contraction in deposit growth compared to large state-owned banks. This deposit drain is accompanied by a measurable reduction in local credit supply. Our results challenge the "central bank neutrality" hypothesis in a heterogeneous banking landscape and suggest that CBDC design—including holding limits and tiered distributional roles—is crucial for maintaining regional financial stability.
+
+**Keywords:** CBDC, e-CNY, Bank Disintermediation, Bank Heterogeneity, Triple-Difference.
+**JEL Codes:** E42, E58, G21.

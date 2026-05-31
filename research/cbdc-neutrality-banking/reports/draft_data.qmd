@@ -1,0 +1,32 @@
+---
+title: "Data and Sample: CBDC and Banking"
+author: "Research Team"
+date: "2026-04-09"
+format: pdf
+---
+
+# Data and Sample
+
+Our empirical analysis relies on three primary data sources: (1) official e-CNY pilot expansion timelines, (2) bank-level financial statements, and (3) city-level macroeconomic indicators.
+
+## e-CNY Pilot Timelines
+We manually collected and cross-referenced the rollout dates of the e-CNY pilot expansion from the People's Bank of China (PBoC) official announcements and major financial news outlets (e.g., Caixin, Xinhua). The pilot expansion occurred in five major phases starting from late 2019 in Shenzhen, Suzhou, Xiong'an, and Chengdu, followed by second and third batches in 2021 and 2022, and eventually covering entire provinces like Guangdong and Jiangsu by late 2022. This staggered rollout provides the necessary variation for our Difference-in-Differences (DiD) identification.
+
+## Bank-Level Financial Data
+We utilize quarterly balance sheet data for commercial banks in China. Given the proprietary nature of full datasets like CSMAR/Wind, our primary sample consists of listed commercial banks and major joint-stock banks (e.g., ICBC for "Big Banks" and Bank of Ningbo for "Small/Regional Banks"). We focus on key metrics: Total Deposits (client principal), Total Loans and Advances, and standard controls such as Total Assets, Non-Performing Loan (NPL) ratios, and Capital Adequacy Ratios (CAR).
+
+## City-Level Macroeconomic Controls
+To account for time-varying local economic conditions, we collect annual and quarterly data on GDP and Total Population for the pilot and non-pilot cities. These data are sourced from the National Bureau of Statistics (NBS) and regional statistical yearbooks.
+
+## Summary Statistics
+Table 1 presents the summary statistics for our sample.
+
+| Variable | Obs | Mean | SD | Min | Max |
+|:---------|:---:|:----:|:--:|:---:|:---:|
+| ln(Deposits) | 12 | 15.82 | 1.84 | 13.56 | 17.21 |
+| ln(Loans) | 12 | 15.51 | 1.90 | 13.18 | 16.96 |
+| Pilot Dummy | 12 | 0.67 | 0.49 | 0 | 1 |
+| Small Bank Dummy | 12 | 0.33 | 0.49 | 0 | 1 |
+| GDP (Billion RMB) | 12 | 2650 | 1050 | 1198 | 4460 |
+
+*Note: Statistics derived from the 2019-2022 sample of ICBC and Bank of Ningbo across treatment cities.*
