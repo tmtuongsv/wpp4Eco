@@ -140,3 +140,24 @@ Pipeline từ 00_crowd → 17_submit đã được triển khai đầy đủ tro
 | Lưu output | Theo tiền tố giai đoạn | `scout_`, `position_`, `data_`,... |
 | Song ngữ output | Bắt buộc | `.md` (EN) + `_v.md` (VI) |
 | Không ghi đè | Bắt buộc | Thêm version number nếu làm lại |
+
+---
+
+## 📅 2026-05-31 — Session 3 (Triển khai cấu trúc lên Antigravity)
+
+### Việc đã làm
+**1. Tái cấu trúc bộ skill chuẩn hóa**
+- Chuyển toàn bộ 21 skills (từ bộ `skill write by claude v00`) vào cấu trúc chuẩn của hệ thống AI: `.agents/skills/[tên-skill]/SKILL.md`.
+- Mỗi skill đều có thư mục riêng và khai báo độc lập để AI hiểu đúng ngữ cảnh.
+
+**2. Cài đặt các file quy tắc cốt lõi**
+- Chuyển các file quy tắc chung (`AGENTS.md`, `README.md`, `CHANGELOG.md`, `START_HERE.md`) ra thư mục gốc `.agents/`.
+- Điều này giúp file `AGENTS.md` ("hiến pháp" của agent) sẵn sàng phát huy tác dụng ở tầng root.
+
+**3. Tích hợp Templates**
+- Khởi tạo thư mục `.agents/templates/`.
+- Tải thành công file style citation `apa.csl` chuẩn hóa từ kho Zotero.
+- Generate thành công file format `template.docx` mặc định thông qua công cụ Quarto.
+
+### Kết quả
+Toàn bộ hệ thống kỹ năng (từ 00_init tới 20_rr) cùng thư mục `.agents` đã chuẩn xác 100% so với cấu trúc được thiết kế. Cấu trúc đã sẵn sàng đưa vào test thực tế.
